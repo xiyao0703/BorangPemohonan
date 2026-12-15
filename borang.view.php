@@ -12,7 +12,7 @@
         <div class="col-md-8">
             
             <div class="d-flex justify-content-between mb-4">
-                <a href=" " class="btn btn-primary w-100 me-2">Session</a >
+                <a href="index.php?source=session" class="btn btn-primary w-100 me-2">Session</a >
                 <a href="index.php?source=cookies" class="btn btn-warning w-100 me-2">Cookies</a >
                 <a href="index.php?source=mysql" class="btn btn-success w-100">MySQL</a >
             </div>
